@@ -21,6 +21,10 @@ Runs several tickets in parallel: one coordinator session talks to you, one work
 
 Each project sets worktrees, answer sources and gates in `<workspace root>/.claude/ticket-orchestrator.md`, starting from `skills/ticket-orchestrator/project-config.md`.
 
+### delegate-to-subagents
+
+A short mindset skill. When a request contains clear, independent work, the agent considers handing it to a fresh subagent on an equal or cheaper model to save tokens. It picks the tier, asks you before spawning, and checks the result. See [delegate-to-subagents](skills/delegate-to-subagents/SKILL.md).
+
 ## Install
 
 Symlink the skill into your Claude Code skills folder:
